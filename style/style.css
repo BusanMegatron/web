@@ -1,0 +1,84 @@
+
+/* zakladne nastavenie stranky */
+body {
+    background-color: #F0F5FA;
+    color: #20344D;
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 16px;
+    margin: 0;
+}
+
+/* hlavicka stranky */
+header {
+    background-color: #A5C4E4;
+    text-align: center;
+    padding: 20px;
+}
+
+/* nadpisy */
+h1 {
+    font-size: 36px;
+}
+
+h2 {
+    color: #416B9A;
+    font-size: 24px;
+}
+
+/* navigacne menu */
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    padding: 0;
+    gap: 20px;
+}
+
+/* odkazy */
+a {
+    color: #416B9A;
+    font-weight: bold;
+}
+
+/* hlavny obsah stranky */
+main {
+    background-color: #FFFFFF;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #416B9A;
+}
+
+/* selektor id */
+#uvod {
+    background-color: #E8EFF8;
+    padding: 15px;
+}
+
+/* selektor class a obtekanie obrazka */
+.obrazok {
+    float: left;
+    margin: 0 15px 10px 0;
+}
+
+/* ukoncenie obtekania obrazkov */
+section {
+    display: flow-root;
+}
+
+/* zaoblenie rohov obrazkov */
+img {
+    border-radius: 8px;
+}
+
+/* zvacsenie obrazkov po prejdeni mysou */
+img:not([usemap]):hover {
+    transform: scale(1.05);
+}
+
+/* pata stranky */
+footer {
+    background-color: #A5C4E4;
+    text-align: center;
+    padding: 20px;
+}
