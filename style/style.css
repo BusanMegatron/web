@@ -82,3 +82,48 @@ footer {
     text-align: center;
     padding: 20px;
 }
+
+/* tabulka s obrazkami */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+caption {
+    font-weight: bold;
+    color: #416B9A;
+    padding: 10px;
+}
+
+/* hlavicka a bunky tabulky */
+th, td {
+    border: 1px solid #416B9A;
+    padding: 10px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #A5C4E4;
+    color: #20344D;
+}
+
+/* obrazky v tabulke */
+td img {
+    display: block;
+    max-width: 120px;
+    height: auto;
+}
+
+/* audio a video */
+audio, video {
+    display: block;
+    max-width: 100%;
+    margin: 10px 0 20px 0;
+}
+
+video {
+    border: 1px solid #416B9A;
+    border-radius: 8px;
+}
